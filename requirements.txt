@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+yt-dlp==2026.07.04
+boto3
+faster-whisper
+edge-tts
+mistralai
+httpx
+numpy
+google-genai
+instagrapi
+requests
